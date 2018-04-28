@@ -10,3 +10,6 @@
 * [Filter Links](./Filter-Links)
 * [Link Labels](./Link-Labels)
 * [Shorten Links](./Shorten-Links)
+
+**Support**
+* [Frequently Asked Questions](./FAQ)
