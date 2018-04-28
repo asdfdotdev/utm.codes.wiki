@@ -9,4 +9,6 @@ utm.codes can be installed on your WordPress site by uploading the plugin manual
 - Search for `utm.codes`
 - Click `Install Now`
 
+![Install utm.codes](https://i.imgur.com/FyvTqCw.png)
+
 Additional information about managing WordPress plugins is [available at the WordPress codex](https://codex.wordpress.org/Managing_Plugins).
