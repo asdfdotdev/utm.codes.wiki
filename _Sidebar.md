@@ -1,6 +1,7 @@
 **Getting Starting**
 * [Installation](./Installation)
 * [Setup & Config](./Setup-&-Config)
+  * [Bitly API](./Bitly-API-Integration)
 
 **Use**
 * [Creating a Link](./Creating-a-Link)
