@@ -4,7 +4,7 @@
   * [Bitly API](./Bitly-API-Integration)
 
 **Use**
-* [Creating Links](./Creating-a-Link)
+* [Creating Links](./Creating-Links)
 * [Batch Social Links](./Batch-Social-Links)
 * [Search Links](./Search-Links)
 * [Filter Links](./Filter-Links)
