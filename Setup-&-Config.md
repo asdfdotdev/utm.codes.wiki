@@ -12,7 +12,7 @@ Link format options are an easy way to take the guesswork out of link creation b
 
 ## Advanced Options
 
-* **Link Labels** provides a custom `Labels` taxonomy for created links. Labels provides a convenient way to create custom link groupings to make finding related links easier.
+* **Link Labels** provides a custom taxonomy for created links. Labels provide a convenient way to create custom link groupings to make finding related links easier.
 
 ## Social Sources
 
