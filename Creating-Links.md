@@ -8,13 +8,10 @@ utm.codes supports building links with the five standard parameters you're alrea
 * **Campaign Content** - Use to differentiate ads
 
 ## Link Tester
-After entering a Link URL utm.codes [will retrieve the url](https://codex.wordpress.org/Function_Reference/wp_remote_get) and verify the request's response header. If the link looks invalid utm.codes will notify you so you can make any changes necessary.
+After entering a Link URL utm.codes [will retrieve the url](https://codex.wordpress.org/Function_Reference/wp_remote_get) and check the response code. If the link looks invalid utm.codes will notify you so you can make any changes necessary.
 
 <img src="https://i.imgur.com/S0iTrtT.png" width="500">
-
 <img src="https://i.imgur.com/LngFr8S.png" width="500">
-
-
 
 
 ## Custom URL Parameters
