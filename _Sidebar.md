@@ -11,5 +11,8 @@
 * [Link Labels](./Link-Labels)
 * [Shorten Links](./Shorten-Links)
 
+**API**
+* [Link Formats](./Link-Formats)
+
 **Support**
 * [Frequently Asked Questions](./FAQ)
