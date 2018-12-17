@@ -11,7 +11,7 @@ Applied before any enabled default utm.codes filters to allow for customization 
 ```
 /**
  * Replace empty campaign names with the site name.
- * Note: Uses pre filter hook to ensure default filters are applied to the prefix value as well for consistent formatting.
+ * Note: Uses pre filter hook to ensure default filters are applied to the value for consistent formatting.
  */
 add_filter(
 	'utmdc_element_pre_filters',
