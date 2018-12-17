@@ -1,4 +1,4 @@
-# Link Formts
+# Link Format
 
 utm.codes makes it easy to add custom link element filters [using the WordPress Plugin API](https://codex.wordpress.org/Plugin_API). Filter functions receive both the value and the link element name allowing for selective application of your custom formatting.
 
@@ -39,6 +39,7 @@ Applied after any enabled default utm.codes filters, the returned value will be 
 ```
 /**
  * Add a prefix of YearQuarter to Campaign Names.
+ * Note: comparison is case insensitive to account for use of default lowercase filter.
  */
 add_filter(
 	'utmdc_element_pre_filters',
