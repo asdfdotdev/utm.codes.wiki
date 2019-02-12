@@ -1,5 +1,3 @@
-# Link Format
-
 utm.codes makes it easy to add custom link element filters [using the WordPress Plugin API](https://codex.wordpress.org/Plugin_API). Filter functions receive both the value and the link element name allowing for selective application of your custom formatting.
 
 ## utmdc_element_pre_filters
