@@ -42,7 +42,7 @@ Applied after any enabled default utm.codes filters, the returned value will be 
  * Note: comparison is case insensitive to account for use of default lowercase filter.
  */
 add_filter(
-	'utmdc_element_pre_filters',
+	'utmdc_element_post_filters',
 	function( $value, $element ) {
 		$prefix      = ( date( 'Y' ) . 'Q' . ceil( date( 'm' ) / 3 ) );
 		$is_campaign = 'utm_campaign' === $element;
