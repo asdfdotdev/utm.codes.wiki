@@ -14,6 +14,10 @@ Link format options are an easy way to take the guesswork out of link creation b
 
 * **Link Labels** provides a custom taxonomy for created links. Labels provide a convenient way to create custom link groupings to make finding related links easier.
 
+* **Notes in Link List** allows link notes to be displayed in the links list for easy scanning of link notes.
+
+* **Notes Preview Length** adjust to increase or decrease the length (in characters) of the notes preview within the links list
+
 ## Social Sources
 
 Select your favorite networks to include them in batch social link creation.
