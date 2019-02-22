@@ -16,7 +16,7 @@ Link format options are an easy way to take the guesswork out of link creation b
 
 * **Notes in Link List** allows link notes to be displayed in the links list for easy scanning of link notes.
 
-* **Notes Preview Length** adjust to increase or decrease the length (in characters) of the notes preview within the links list
+* **Notes Preview Length** adjust to increase or decrease the length (in words - using wp_trim_words()) of the notes preview within the links list
 
 ## Social Sources
 
