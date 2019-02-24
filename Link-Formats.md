@@ -1,6 +1,6 @@
-utm.codes makes it easy to add custom link element filters [using the WordPress Plugin API](https://codex.wordpress.org/Plugin_API). Filter functions receive both the value and the link element name allowing for selective application of your custom formatting.
+utm.codes makes it easy to add custom link element formatting [using the WordPress Plugin API](https://codex.wordpress.org/Plugin_API). The filter callback function receives both the value and the link element name allowing for selective application of your custom formatting.
 
-## utmdc_element_pre_filters
+## Filter Tag: utmdc_element_pre_filters
 
 Applied before any enabled default utm.codes filters to allow for customization of the value while maintaining default filter formats.
 
@@ -28,7 +28,7 @@ add_filter(
 );
 ```
 
-## utmdc_element_post_filters
+## Filter Tag: utmdc_element_post_filters
 
 Applied after any enabled default utm.codes filters, the returned value will be saved.
 
