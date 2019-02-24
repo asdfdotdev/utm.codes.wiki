@@ -13,6 +13,7 @@
 
 **API**
 * [Link Formats](./Link-Formats)
+* [Social Networks](./Social-Networks)
 
 **Support**
 * [Frequently Asked Questions](./FAQ)
