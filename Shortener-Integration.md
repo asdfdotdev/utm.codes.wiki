@@ -1,0 +1,3 @@
+utm.codes provides a number of options for shortening links. Built-in support is available for both [Bitly](./Bitly-API-Integration) and [Rebrandly](./Rebrandly-API-Integration) APIs. Additionally, you can add your own [custom shortener class](./Shortener-Class) by implementing our shortener interface and adding it via an API filter.
+
+To enable shortening when saving links using your preferred service update your [Shortener settings](./Setup-&-Config#url-shortener).
