@@ -26,6 +26,8 @@ The filter sets the style and contents for the error message. The `notice` class
 - Green: `notice-success`
 - Blue: `notice-info`
 
+### Example Usage
+
 ```
 add_filter(
 	'utmdc_error_message',
