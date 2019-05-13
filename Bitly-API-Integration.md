@@ -16,4 +16,4 @@ utm.codes uses a [Generic Access Token](https://dev.bitly.com/authentication.htm
 - Scroll to the `URL Shortener` section
 - Enter your token and Save Changes
 
-<img src="https://i.imgur.com/3cx44l4.png" width="500">
+<img src="https://i.imgur.com/5fs541t.jpg" width="500">
