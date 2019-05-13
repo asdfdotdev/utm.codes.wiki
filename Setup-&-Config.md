@@ -24,4 +24,4 @@ Select your favorite networks to include them in batch social link creation.
 
 ## URL Shortener
 
-Enter your [Bitly Generic Access token](./Bitly-API-Integration) to enable shortening links.
+Select [Bitly](./Bitly-API-Integration) or [Rebrandly](./Rebrandly-API-Integration) and enter your API key.
