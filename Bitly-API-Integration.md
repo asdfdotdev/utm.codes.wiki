@@ -10,10 +10,11 @@ utm.codes uses a [Generic Access Token](https://dev.bitly.com/authentication.htm
 - Click `Generic Access Token`
 - Enter your password to generate your token
 
-## Add Token to utm.codes
+## Add API Key to utm.codes
 
-- Select `utm.codes` under the Settings menu
-- Scroll to the `URL Shortener` section
-- Enter your token and Save Changes
+- Select utm.codes under the WordPress admin Settings menu
+- Scroll to the URL Shortener section
+- Select Rebrandly as your Shortener Service
+- Enter your API Key and Save Changes
 
 <img src="https://i.imgur.com/5fs541t.jpg" width="500">
