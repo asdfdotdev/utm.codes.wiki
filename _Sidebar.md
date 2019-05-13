@@ -2,6 +2,7 @@
 * [Installation](./Installation)
 * [Setup & Config](./Setup-&-Config)
   * [Bitly API](./Bitly-API-Integration)
+  * [Rebrandly API](./Rebrandly-API-Integration)
 
 **Use**
 * [Creating Links](./Creating-Links)
@@ -14,6 +15,7 @@
 **API**
 * [Link Formats](./Link-Formats)
 * [Social Networks](./Social-Networks)
+* [Link Shortener](./Custom-Shortener)
 
 **Support**
 * [Frequently Asked Questions](./FAQ)
