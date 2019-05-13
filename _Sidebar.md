@@ -16,6 +16,7 @@
 * [Link Formats](./Link-Formats)
 * [Social Networks](./Social-Networks)
 * [Link Shortener](./Custom-Shortener)
+* [Error Messages](./Custom-Error-Messages)
 
 **Support**
 * [Frequently Asked Questions](./FAQ)
