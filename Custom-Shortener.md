@@ -95,7 +95,6 @@ The `utmdc_shorten_object` filter allows you to replace the active shortener wit
 
 ```
 add_filter('utmdc_shorten_object', function( $shortener ){
-	require_once 'shorten/interface.php';
 	include_once 'PATH_TO_YOUR_/shortener.php';
 	return new CustomShortener( 'YOUR_API_KEY' );
 });
