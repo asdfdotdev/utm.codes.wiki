@@ -16,3 +16,7 @@ utm.codes uses your [API Key](https://developers.rebrandly.com/docs/get-started)
 - Enter your API Key and Save Changes
 
 <img src="https://i.imgur.com/Vml7mmb.jpg" width="500">
+
+## Rebrandly Account Link Limits
+
+If you're using a Free Rebrandly account for development we've put together a script that makes it easy to delete old links to avoid maxing out at 500 links and/or having to delete links manually. [Download recleanly here.](https://github.com/asdfdotdev/dots/blob/master/bash/scripts/recleanly)
