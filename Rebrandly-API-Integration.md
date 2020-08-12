@@ -15,7 +15,15 @@ utm.codes uses your [API Key](https://developers.rebrandly.com/docs/get-started)
 - Select `Rebrandly` as your Shortener Service
 - Enter your API Key and Save Changes
 
-<img src="https://i.imgur.com/Vml7mmb.jpg" width="500">
+<img src="https://i.imgur.com/yhPtfri.png" width="600">
+
+## Short Domain Options
+
+By default rebrand.ly will be available selected for links shortened using Rebrandly. If you've [connected your domain to Rebrandly](https://support.rebrandly.com/hc/en-us/articles/222533148-Connect-a-Domain-I-Already-Own-Change-My-DNS) or [registered a domain with them](https://support.rebrandly.com/hc/en-us/articles/225551448-Domain-Pricing-for-Custom-Short-URLs) you can use that domain for shortening links created with utm.codes.
+
+After completing the steps above to provide your Rebrandly credentials check the checkbox labeled `Update Options from Rebrandly.`. When this checkbox is checked when saving your utm.codes settings the list of options for your "Short Domain" will be updated with the options available for the Rebrandly account you've entered the API Key for. When the page reloads select the domain you'd like to use and save your changes again, the newly selected Short Domain will be used for short links when creating or edited marketing links with utm.codes.
+
+> Note: You only need to check the update checkbox to retrieve new short domain options after making changes to your Rebrandly account. The Short Domain options will be saved by utm.codes to allow you to make change any time you like.
 
 ## Rebrandly Account Link Limits
 
