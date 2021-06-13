@@ -5,7 +5,7 @@ The file for your shortener class can live anywhere in your WordPress site codeb
 
 - shorten()
 - get_response()
-- ger_error()
+- get_error()
 
 ### Example Class
 ```
