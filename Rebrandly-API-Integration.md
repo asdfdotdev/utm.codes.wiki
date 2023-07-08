@@ -25,7 +25,7 @@ After completing the steps above to provide your Rebrandly credentials check the
 
 > Note: You only need to check the update checkbox to retrieve new short domain options after making changes to your Rebrandly account. The Short Domain options will be saved by utm.codes to allow you to make change any time you like.
 
-## Rebrandly Account Link Limits
+## Rebrandly Account Limits
 
 Due to the substantially reduced account limits Rebrandly unit tests are not run by default. To enable them update the testing `config.inc.php` and change `UTMDC_REBRANDLY_DO_TESTS` to `true` to enable the Rebrandly unit tests.
 
