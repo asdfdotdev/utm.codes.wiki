@@ -29,4 +29,4 @@ After completing the steps above to provide your Rebrandly credentials check the
 
 Due to the substantially reduced account limits Rebrandly unit tests are not run by default. To enable them update the testing `config.inc.php` and change `UTMDC_REBRANDLY_DO_TESTS` to `true` to enable the Rebrandly unit tests.
 
-We've put together a script that makes it easy to delete old links to avoid maxing out the number of links your account supports and/or having to delete links manually. [Download recleanly here.](https://github.com/asdfdotdev/dots/blob/master/bash/scripts/recleanly)
+We've put together a script that makes it easy to delete old links to avoid maxing out the number of active links your account allows or having to delete links manually. [Download recleanly here.](https://github.com/asdfdotdev/dots/blob/master/bash/scripts/recleanly)
