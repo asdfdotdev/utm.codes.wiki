@@ -27,4 +27,6 @@ After completing the steps above to provide your Rebrandly credentials check the
 
 ## Rebrandly Account Link Limits
 
-If you're using a Free Rebrandly account for development we've put together a script that makes it easy to delete old links to avoid maxing out at 500 links and/or having to delete links manually. [Download recleanly here.](https://github.com/asdfdotdev/dots/blob/master/bash/scripts/recleanly)
+Due to the substantially reduced account limits Rebrandly unit tests are not run by default. To enable them update the testing `config.inc.php` and change `UTMDC_REBRANDLY_DO_TESTS` to `true` to enable the Rebrandly unit tests.
+
+We've put together a script that makes it easy to delete old links to avoid maxing out the number of links your account supports and/or having to delete links manually. [Download recleanly here.](https://github.com/asdfdotdev/dots/blob/master/bash/scripts/recleanly)
